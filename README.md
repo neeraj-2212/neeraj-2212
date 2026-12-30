@@ -15,10 +15,10 @@ I build fast, production-ready websites, full-stack MVPs, mobile apps, and custo
 | Project | Stack | What it does |
 |---|---|---|
 | **[ShaktiYatra](https://shaktiyatra-admin.vercel.app)** *(Live Admin · White-Label)* | Expo React Native · Next.js · Supabase | Outstation cab booking platform: Customer & Driver Android apps, Admin Web Dashboard, 16-table PostgreSQL schema, RBAC RLS, atomic dispatch RPCs, Edge Functions & FCM push notifications. |
-| **[SOLEFORM (`footwear-site`)](https://github.com/neeraj-2212/footwear-site)** | React 18 · Vite 5 · OGL · GSAP | Animated footwear brand showcase with mouse-reactive WebGL Threads background, BounceCards hero fan, filterable catalog & multi-image product modal. |
+| **[SOLEFORM (`footwear-site`)](https://soleform-demo.vercel.app)** ([Repo](https://github.com/neeraj-2212/footwear-site)) | React 18 · Vite 5 · OGL · GSAP | Animated footwear brand showcase with mouse-reactive WebGL Threads background, BounceCards hero fan, filterable catalog & multi-image product modal. |
 | **[Pennywise](https://neeraj-2212.github.io/Pennywise/)** ([Repo](https://github.com/neeraj-2212/Pennywise)) | HTML/CSS/JS · Firebase · PWA | Offline-first personal finance tracker with phone+PIN auth, real-time Firestore sync, CSV import, monthly goals & strict per-user security rules. |
 | **[Roadpay ERP](https://github.com/neeraj-2212/Roadpay_ERP)** | Python · Odoo 18.0 · XML | Toll management ERP module featuring operator, manager, plaza & transaction views, sequences, security groups & record rules *(built during Odoo 18 training at BizzAppDev Systems Pvt. Ltd.)*. |
-| **[Job Search AI](https://github.com/neeraj-2212/Job_Search_AI_DJANGO)** | Python · Django · AI | Resume analyzer & intelligent job recommendation platform matching candidate skills to open roles. |
+| **[Job Search AI](https://neerajsuhanda.gumroad.com/l/jobsearch)** *(Starter Kit)* | Python · Django · AI | Resume analyzer & intelligent job recommendation platform matching candidate skills to open roles. |
 | **[TrackEasier (`expense-tracker`)](https://github.com/neeraj-2212/expense-tracker)** | Flutter · Dart · Firestore · `fl_chart` | Android budget & expense tracker with interactive spending charts, Lottie animations & color-coded categories. |
 
 ---
